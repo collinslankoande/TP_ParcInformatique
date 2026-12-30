@@ -1,0 +1,72 @@
+=== TEST 1 : cycle de vie des objets ===
+Avant le bloc : 0 equipement(s)
+id original=1, id copie=2
+Maintenance serveur 8 coeurs : 4000 DH
+Dans le bloc : 3 equipement(s)
+Apres le bloc : 0 equipement(s)
+
+=== TEST 2 : donnees invalides ===
+Refuse : Prix d'achat invalide
+
+=== TEST 3 : numero de serie en double ===
+Rejete : numero de serie deja existant
+
+=== TEST 4 : affectation et changements d'etat ===
+Maintenance apres reforme : 0 DH
+Refuse : Equipement hors service : changement d'etat refuse
+
+=== INVENTAIRE COMPLET ===
+[ID #4] Poste de travail | SN: DELL-001 | Dell Latitude 5540 (2024)
+Etat: En service | Prix achat: 14000.00 DH | Maintenance/an: 725.00 DH
+Details: OS=Ubuntu 24.04 | RAM=64 Go | Utilisateur=M. Ben Abdellah
+----------------------------------------
+[ID #5] Poste de travail | SN: LEN-002 | Lenovo ThinkPad T14 (2023)
+Etat: En service | Prix achat: 11000.00 DH | Maintenance/an: 550.00 DH
+Details: OS=Windows 11 | RAM=16 Go | Utilisateur=Non affecte
+----------------------------------------
+[ID #6] Serveur | SN: HPE-104 | HPE DL380 (2023)
+Etat: En maintenance | Prix achat: 65000.00 DH | Maintenance/an: 6740.00 DH
+Details: CPU=32 coeurs | Stockage=8.00 To | Virtualise=Oui
+----------------------------------------
+[ID #7] Serveur | SN: DELL-SRV-2 | Dell R750 (2022)
+Etat: En service | Prix achat: 50000.00 DH | Maintenance/an: 5000.00 DH
+Details: CPU=16 coeurs | Stockage=4.00 To | Virtualise=Non
+----------------------------------------
+[ID #8] Equipement reseau | SN: CSCO-09 | Cisco Catalyst 9200 (2022)
+Etat: Hors service | Prix achat: 22000.00 DH | Maintenance/an: 0.00 DH
+Details: Ports=48 | Debit=10.00 Gbps | IP Admin=192.168.10.1
+----------------------------------------
+[ID #9] Equipement reseau | SN: TPL-010 | TP-Link SG1024 (2021)
+Etat: En service | Prix achat: 3000.00 DH | Maintenance/an: 210.00 DH
+Details: Ports=24 | Debit=1.00 Gbps | IP Admin=192.168.10.2
+----------------------------------------
+
+=== EQUIPEMENTS EN SERVICE ===
+[ID #4] Poste de travail | SN: DELL-001 | Dell Latitude 5540 (2024)
+Etat: En service | Prix achat: 14000.00 DH | Maintenance/an: 725.00 DH
+Details: OS=Ubuntu 24.04 | RAM=64 Go | Utilisateur=M. Ben Abdellah
+----------------------------------------
+[ID #5] Poste de travail | SN: LEN-002 | Lenovo ThinkPad T14 (2023)
+Etat: En service | Prix achat: 11000.00 DH | Maintenance/an: 550.00 DH
+Details: OS=Windows 11 | RAM=16 Go | Utilisateur=Non affecte
+----------------------------------------
+[ID #7] Serveur | SN: DELL-SRV-2 | Dell R750 (2022)
+Etat: En service | Prix achat: 50000.00 DH | Maintenance/an: 5000.00 DH
+Details: CPU=16 coeurs | Stockage=4.00 To | Virtualise=Non
+----------------------------------------
+[ID #9] Equipement reseau | SN: TPL-010 | TP-Link SG1024 (2021)
+Etat: En service | Prix achat: 3000.00 DH | Maintenance/an: 210.00 DH
+Details: Ports=24 | Debit=1.00 Gbps | IP Admin=192.168.10.2
+----------------------------------------
+
+=== RECAPITULATIF ===
+Cout total d'acquisition : 165000.00 DH
+Cout annuel de maintenance : 13225.00 DH
+Equipements en memoire : 6 equipement(s)
+
+=== TEST 5 : suppression ===
+Supprime
+Introuvable
+Cout total d'acquisition : 100000.00 DH
+Cout annuel de maintenance : 6485.00 DH
+Equipements en memoire : 5 equipement(s)
